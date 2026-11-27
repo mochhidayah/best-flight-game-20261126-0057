@@ -1,0 +1,5 @@
+node_modules/
+out/
+.DS_Store
+# Ridge-run scratch: local playtest captures live outside the repo.
+smoke/
